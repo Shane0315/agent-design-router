@@ -3,7 +3,7 @@
 > 给 AI Agent 的前端设计需求调度器：判断一个设计需求该交给哪个设计 Skill，本机缺这个 Skill 就先装上，再给承接者下达防同质化的执行要求。
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Skill Version](https://img.shields.io/badge/version-1.3.1-green)](#)
+[![Skill Version](https://img.shields.io/badge/version-1.3.2-green)](#)
 
 ## 解决什么问题
 
