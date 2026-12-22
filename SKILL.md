@@ -183,3 +183,7 @@ version: 1.3.2
 > 🎯 判定：改进已有 × 产品向 → 交给 `impeccable` audit
 > 🎯 判定：从零新建 × 营销向，方向未定 → 先 `qiaomu-design` 出小样，随后 `design-taste-frontend` 落地
 > 🎯 判定：改进已有 × 信息型长页 → 交给 `impeccable` layout，图表交 `dataviz`；方向：光学检测报告
+
+## 按需安装与依赖确认
+
+安装入口只负责安装 `design-router` 主 Skill，不预装全部承接 Skill。路由运行并判定本次交付物后，如果命中的承接 Skill 未安装，先向用户说明命中的 Skill、用途和不安装时的降级方案，等待确认后只安装该 Skill；已安装的跳过。用户拒绝时继续完成可用范围内的交付，并明确哪些能力会缺失，不得把未调用的子 Skill 一并安装。
